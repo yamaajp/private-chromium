@@ -390,6 +390,7 @@
           <a href="#home" data-route="home" class="nav-tab px-3.5 py-1.5 rounded-full transition-colors">Home</a>
           <a href="#free" data-route="free" class="nav-tab px-3.5 py-1.5 rounded-full transition-colors">Free</a>
           <a href="#vip" data-route="vip" class="nav-tab px-3.5 py-1.5 rounded-full transition-colors">VIP $5</a>
+          <a href="#updates" data-route="updates" class="nav-tab px-3.5 py-1.5 rounded-full transition-colors">Updates</a>
           <a href="#support" data-route="support" class="nav-tab px-3.5 py-1.5 rounded-full transition-colors inline-flex items-center gap-1.5">
             <span>Support</span>
             <span id="nav-status-dot" class="status-dot" title="Admin availability"></span>
@@ -417,6 +418,7 @@
           <a href="#home" data-route="home" class="mobile-nav-tab px-4 py-2.5 rounded-2xl text-center transition-colors">Home</a>
           <a href="#free" data-route="free" class="mobile-nav-tab px-4 py-2.5 rounded-2xl text-center transition-colors">Free</a>
           <a href="#vip" data-route="vip" class="mobile-nav-tab px-4 py-2.5 rounded-2xl text-center transition-colors">VIP $5</a>
+          <a href="#updates" data-route="updates" class="mobile-nav-tab px-4 py-2.5 rounded-2xl text-center transition-colors">Updates</a>
           <a href="#support" data-route="support" class="mobile-nav-tab px-4 py-2.5 rounded-2xl text-center transition-colors inline-flex items-center justify-center gap-1.5">
             <span>Support</span>
             <span id="mobile-status-dot" class="status-dot"></span>
@@ -443,7 +445,7 @@
           <div class="lg:col-span-6 space-y-6">
             <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-ink/5 border border-ink/10 text-xs font-semibold text-ink">
               <span>Current Build:</span>
-              <span class="dynamic-build-label">VIP v2.0</span>
+              <span class="dynamic-build-label">VIP v2.1</span>
             </div>
 
             <h1 class="font-display font-semibold text-3xl sm:text-4xl lg:text-[44px] leading-[1.12] tracking-tight text-ink">
@@ -494,8 +496,8 @@
                 <p class="text-sm text-slate leading-relaxed">Streams PulseAudio directly over WebSockets with drift protection and single-stream echo locking.</p>
               </div>
               <div>
-                <h3 class="text-sm font-semibold text-ink">Floating QoL Pill &amp; Downloads Bridge</h3>
-                <p class="text-sm text-slate leading-relaxed">Includes Noto Emoji and Japanese/Korean/Chinese fonts, saved volume, one-click Chrome restart, auto-boot devcontainer, and a Downloads drawer that saves remote files straight to your real device.</p>
+                <h3 class="text-sm font-semibold text-ink">Draggable Pill, Anime Themes &amp; Two-Way Bridge</h3>
+                <p class="text-sm text-slate leading-relaxed">Includes Kawaii and Mature Anime themes, Client Ambient FX, two-way drag-and-drop file upload and download, microphone passthrough, Stereo/Mono audio toggle, unminimize Focus button, mini desktop apps, live Stats HUD, and a Live Wallpaper Start Page.</p>
               </div>
             </div>
           </div>
@@ -536,7 +538,7 @@
               <tr>
                 <td class="py-4 pr-4 font-semibold text-ink align-top">Audio</td>
                 <td class="py-4 px-4 text-slate align-top">Basic wrapper audio</td>
-                <td class="py-4 pl-4 text-ink font-medium align-top">160 kbps stereo Opus with drift guard</td>
+                <td class="py-4 pl-4 text-ink font-medium align-top">160 kbps Stereo / 64 kbps Mono Opus + Mic passthrough</td>
               </tr>
               <tr>
                 <td class="py-4 pr-4 font-semibold text-ink align-top">Setup Effort</td>
@@ -551,7 +553,7 @@
               <tr>
                 <td class="py-4 pr-4 font-semibold text-ink align-top">Floating Controls</td>
                 <td class="py-4 px-4 text-slate align-top">Full web wrapper</td>
-                <td class="py-4 pl-4 text-ink font-medium align-top">Minimal floating pill (Downloads drawer, saved volume, fullscreen, Chrome restart)</td>
+                <td class="py-4 pl-4 text-ink font-medium align-top">Draggable Hub pill (5 themes, Ambient FX, two-way files, Focus, Live Start Page, mini apps, live stats)</td>
               </tr>
               <tr>
                 <td class="py-4 pr-4 font-semibold text-ink align-top">Support</td>
@@ -777,14 +779,14 @@
                 $5 one-time via Cash App
               </div>
               <div class="inline-block px-3 py-1 rounded-full bg-white/10 border border-white/15 text-white/80 text-xs font-medium">
-                Current Build: <span class="dynamic-build-label">VIP v2.0</span>
+                Current Build: <span class="dynamic-build-label">VIP v2.1</span>
               </div>
             </div>
             <h1 class="font-display font-semibold text-3xl sm:text-4xl tracking-tight text-white">
               VIP Edition (KasmVNC + Opus Audio)
             </h1>
             <p class="text-[15px] leading-relaxed text-white/75">
-              Built around KasmVNC dynamic WebP streaming, 160 kbps stereo Opus audio with single-stream echo lock, full Noto Color Emoji and Japanese/Korean/Chinese fonts, a floating QoL pill (saved volume, one-click Chrome restart, fullscreen, and a Downloads drawer to save remote files directly to your phone or PC), and plug-and-play devcontainer auto-boot with zero Clerk keys or database setup.
+              Built around KasmVNC dynamic WebP streaming with smart Video Mode, 160 kbps Stereo / 64 kbps Mono Opus audio, microphone passthrough, full Noto Emoji and CJK fonts, a draggable pill and Hub (Kawaii and Mature Anime themes, Client Ambient FX, two-way drag-and-drop file transfer, unminimize Focus button, mini desktop apps, live CPU/RAM HUD, desktop and Live Wallpaper Start Page), and plug-and-play devcontainer auto-boot.
             </p>
 
             <!-- Collapsible "What's Inside the VIP ZIP" -->
@@ -1036,6 +1038,84 @@
           </div>
         </div>
         <p class="filter-empty hidden text-sm text-slate py-4 text-center">No matches found. Try another keyword or click Clear.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE: UPDATES, CHANGELOG & HOW TO UPDATE (#updates)
+    ==================================================================== -->
+    <section id="page-updates" class="page-view space-y-10">
+      <!-- Updates Hero -->
+      <div class="glass-card p-6 sm:p-10 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-ink/5 border border-ink/10 text-xs font-semibold text-ink">
+              <span>Latest Build:</span>
+              <span class="dynamic-build-label">VIP v2.1</span>
+            </div>
+            <h1 class="font-display font-semibold text-3xl sm:text-4xl tracking-tight text-ink">
+              Updates &amp; Changelog
+            </h1>
+            <p class="text-sm sm:text-[15px] text-slate leading-relaxed max-w-2xl">
+              Track every release, see what changed, and follow the quick steps below to update your Codespace without losing your saved Chrome logins or extensions.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 self-start sm:self-center">
+            <button type="button" data-cl-filter="All" class="cl-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-ink text-snow cursor-pointer">All</button>
+            <button type="button" data-cl-filter="VIP" class="cl-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-ink/15 text-ink cursor-pointer">VIP</button>
+            <button type="button" data-cl-filter="Free" class="cl-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-ink/15 text-ink cursor-pointer">Free</button>
+            <button type="button" data-cl-filter="Site" class="cl-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-ink/15 text-ink cursor-pointer">Site</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Changelog Feed -->
+      <div id="changelog-feed" class="space-y-5"></div>
+
+      <!-- How to Update Guide (VIP + Free) -->
+      <div class="glass-card p-6 sm:p-10 space-y-8">
+        <div class="space-y-1.5 pb-5 hairline-b">
+          <h2 class="font-display font-semibold text-2xl sm:text-3xl tracking-tight text-ink">
+            How to Update Without Losing Your Logins
+          </h2>
+          <p class="text-sm text-slate leading-relaxed">
+            Your Chrome profile, saved logins, extensions, and downloads live in <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">.local/private-browser/kasm-profile</span> and <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">~/Downloads</span>. Updating the script files will NOT erase them.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- VIP Update Guide -->
+          <div class="rounded-2xl border border-ink/12 bg-white/75 p-6 space-y-4">
+            <div class="inline-block px-3 py-1 rounded-full bg-ink text-snow text-xs font-semibold">VIP Buyers (KasmVNC)</div>
+            <ol class="space-y-3 text-sm text-slate leading-relaxed">
+              <li><span class="font-semibold text-ink">1. Get the new VIP ZIP:</span> Grab the latest release from Discord (<span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">thyanony_</span>) or ask in <a href="#support" data-route="support" class="underline text-ink">Live Support</a> with your buyer tag or receipt.</li>
+              <li><span class="font-semibold text-ink">2. Optional backup:</span> In your Codespace terminal, press Ctrl+C if Chrome is running, then run:
+                <div class="mt-2 flex items-center justify-between gap-2 rounded-xl bg-white border border-ink/12 px-3 py-2">
+                  <code class="font-mono text-[11px] text-ink overflow-x-auto whitespace-nowrap">mkdir -p backup-old &amp;&amp; mv kasm-gateway.mjs start-kasm.sh backup-old/</code>
+                  <button type="button" data-copy="mkdir -p backup-old && mv kasm-gateway.mjs start-kasm.sh backup-old/" class="copy-btn shrink-0 px-2.5 py-1 rounded-full bg-ink/5 hover:bg-ink hover:text-snow text-[11px] font-medium text-ink transition-colors cursor-pointer">Copy</button>
+                </div>
+              </li>
+              <li><span class="font-semibold text-ink">3. Drop in the new files:</span> Unzip the new VIP ZIP and drag <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">kasm-gateway.mjs</span> and <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">start-kasm.sh</span> into the root folder of your Codespace (the top repo name, not inside any subfolder).</li>
+              <li><span class="font-semibold text-ink">4. Relaunch &amp; refresh:</span> Run this in the terminal, wait ~20 seconds for any new tools to install, then refresh port 6901:
+                <div class="mt-2 flex items-center justify-between gap-2 rounded-xl bg-white border border-ink/12 px-3 py-2">
+                  <code class="font-mono text-[11px] text-ink">chmod +x start-kasm.sh &amp;&amp; bash start-kasm.sh</code>
+                  <button type="button" data-copy="chmod +x start-kasm.sh && bash start-kasm.sh" class="copy-btn shrink-0 px-2.5 py-1 rounded-full bg-ink/5 hover:bg-ink hover:text-snow text-[11px] font-medium text-ink transition-colors cursor-pointer">Copy</button>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Free Update Guide -->
+          <div class="rounded-2xl border border-ink/12 bg-white/75 p-6 space-y-4">
+            <div class="inline-block px-3 py-1 rounded-full border border-ink/20 bg-white text-ink text-xs font-semibold">Free Edition (noVNC)</div>
+            <ol class="space-y-3 text-sm text-slate leading-relaxed">
+              <li><span class="font-semibold text-ink">1. Download the fresh Free ZIP:</span> Go to the <a href="#free" data-route="free" class="underline text-ink">Free page</a> and download the latest ZIP directly.</li>
+              <li><span class="font-semibold text-ink">2. Replace updated scripts:</span> Unzip it and upload the updated files (such as <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">setup.sh</span>, <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">start.sh</span>, or <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">.devcontainer/devcontainer.json</span>) into your Private GitHub repo.</li>
+              <li><span class="font-semibold text-ink">3. Keep your Clerk keys:</span> If your existing <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">.env</span> file is already in your Codespace, you do not need to re-enter your Clerk keys. Just run <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">bash start.sh</span>.</li>
+              <li><span class="font-semibold text-ink">4. Rebuilding if needed:</span> If a Free update changes system packages in <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">devcontainer.json</span>, open the Codespaces Command Palette (Ctrl+Shift+P) and run <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">Codespaces: Rebuild Container</span>.</li>
+            </ol>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1313,6 +1393,53 @@
             </button>
             <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">The Free Edition is the earlier React/Express web wrapper that uses Clerk for login gating. The VIP Edition removes Clerk, PostgreSQL, and the React wrapper completely.</p></div></div>
           </div>
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">How do I update to a new version without losing my logins?</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">Your Chrome profile lives inside <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">.local/private-browser/kasm-profile</span>, separate from the scripts. Just replace <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">kasm-gateway.mjs</span> and <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">start-kasm.sh</span> in your Codespace root folder and run <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">bash start-kasm.sh</span>. See full steps on the <a href="#updates" data-route="updates" class="underline text-ink">Updates</a> page.</p></div></div>
+          </div>
+
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">Why does CPU Load spike or Memory sit around 2.5 GB in Stats?</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">About 2 to 3 GB of RAM is normal for Linux, KasmVNC, and Chrome combined (your Codespace has 8 GB total). If CPU stays high on a 2-core machine, close extra video tabs or switch away from the animated Start Page, then set Hub -&gt; Stream to <strong>Data Saver</strong> and audio to <strong>Mono 64k</strong>.</p></div></div>
+          </div>
+
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">How do I set a desktop wallpaper or live wallpaper in VIP?</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">Click <strong>Hub -&gt; Style</strong> on the floating pill. You can upload an image or paste a URL for the Linux desktop wallpaper (toggle Windowed mode in Hub -&gt; Apps to see it), or upload an MP4/WebM/GIF for the built-in Live Start Page (<span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">/_newtab</span>), which pauses automatically when you switch tabs.</p></div></div>
+          </div>
+
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">How do I upload files or use my microphone in VIP?</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">Drag and drop any file directly onto your Private Chromium browser tab (or click <strong>Files -&gt; Upload</strong>) to send it into remote Chrome's <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">~/Downloads</span> folder. For voice, click <strong>Mic: Off</strong> on the pill, allow browser mic access, and select <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">Private_Chromium_Mic</span> inside Chrome.</p></div></div>
+          </div>
+
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">I accidentally minimized Chrome and cannot find it</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">In VIP v2.1, click <strong>Focus</strong> on the floating pill to unminimize Chrome immediately without losing a single tab. You can also middle-click the empty desktop and pick Workspaces -&gt; Icons.</p></div></div>
+          </div>
+
+          <div class="faq-item filter-item">
+            <button type="button" class="faq-trigger w-full py-4 flex items-center justify-between gap-4 text-left cursor-pointer">
+              <span class="text-sm sm:text-[15px] font-semibold text-ink">How do I change themes, move the pill, or hide the left sidebar?</span>
+              <svg class="faq-icon shrink-0 text-ink" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-body"><div class="faq-inner"><p class="pb-4 text-sm text-slate leading-relaxed">Drag the <span class="font-mono text-xs bg-ink/5 px-1.5 py-0.5 rounded">::</span> grip on the floating pill to move it anywhere (double-click to snap back). Open <strong>Hub -&gt; Style</strong> to pick Kawaii Anime, Mature Anime, Snowy Mono, OLED Black, or Emerald themes and Ambient FX, or open <strong>Hub -&gt; Stream</strong> to hide KasmVNC's left sidebar.</p></div></div>
+          </div>
         </div>
         <p class="filter-empty hidden text-sm text-slate py-4 text-center">No matching questions found. Try another keyword or click Clear.</p>
       </div>
@@ -1462,6 +1589,7 @@
             </button>
             <button type="button" data-admin-tab="buyers" class="admin-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer">VIP Buyer Tracker</button>
             <button type="button" data-admin-tab="settings" class="admin-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer">Site Controls</button>
+            <button type="button" data-admin-tab="changelog" class="admin-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer">Changelog</button>
             <button type="button" data-admin-tab="owner" class="admin-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors cursor-pointer">Admin Info</button>
           </div>
         </div>
@@ -1701,7 +1829,7 @@
               </div>
               <div class="space-y-1.5">
                 <label class="text-xs font-semibold text-ink">Current Build Label</label>
-                <input id="set-build-label" type="text" value="VIP v2.0" class="w-full rounded-2xl border border-ink/15 bg-white px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-ink" />
+                <input id="set-build-label" type="text" value="VIP v2.1" class="w-full rounded-2xl border border-ink/15 bg-white px-4 py-2.5 text-sm text-ink focus:outline-none focus:border-ink" />
               </div>
             </div>
 
@@ -1730,6 +1858,56 @@
               Save Live Settings
             </button>
           </form>
+        </div>
+
+        <!-- TAB 5: LIVE CHANGELOG PUBLISHER -->
+        <div id="admin-panel-changelog" class="admin-panel hidden space-y-6">
+          <form id="add-changelog-form" class="glass-card p-6 sm:p-8 space-y-4">
+            <div class="space-y-1">
+              <h2 class="font-display font-semibold text-xl text-ink">Publish Changelog Entry</h2>
+              <p class="text-xs text-slate">New entries appear immediately at the top of the public #updates page without re-uploading index.html.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="space-y-1">
+                <label class="text-xs font-semibold text-ink">Version</label>
+                <input id="cl-version-in" type="text" required placeholder="e.g. VIP v2.2" class="w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2 text-sm text-ink focus:outline-none focus:border-ink" />
+              </div>
+              <div class="space-y-1">
+                <label class="text-xs font-semibold text-ink">Tier</label>
+                <select id="cl-tier-in" class="w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2 text-sm text-ink focus:outline-none">
+                  <option value="VIP">VIP</option>
+                  <option value="Free">Free</option>
+                  <option value="Site">Site</option>
+                </select>
+              </div>
+              <div class="space-y-1">
+                <label class="text-xs font-semibold text-ink">Release Date</label>
+                <input id="cl-date-in" type="text" placeholder="e.g. Dec 15, 2026" class="w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2 text-sm text-ink focus:outline-none focus:border-ink" />
+              </div>
+            </div>
+
+            <div class="space-y-1">
+              <label class="text-xs font-semibold text-ink">Headline</label>
+              <input id="cl-title-in" type="text" required placeholder="e.g. Lower CPU Start Page + Faster Audio" class="w-full rounded-xl border border-ink/15 bg-white px-3.5 py-2 text-sm text-ink focus:outline-none focus:border-ink" />
+            </div>
+
+            <div class="space-y-1">
+              <label class="text-xs font-semibold text-ink">Changes (one bullet per line)</label>
+              <textarea id="cl-notes-in" required rows="4" placeholder="Added custom bookmark tiles to Start Page&#10;Reduced idle CPU usage on 2-core Codespaces&#10;Fixed clipboard sync on iOS Safari" class="w-full rounded-2xl border border-ink/15 bg-white px-4 py-3 text-sm text-ink focus:outline-none focus:border-ink resize-y"></textarea>
+            </div>
+
+            <button type="submit" class="px-6 py-2.5 rounded-full bg-ink text-snow text-xs font-semibold hover:bg-charcoal cursor-pointer">
+              Publish to #updates
+            </button>
+          </form>
+
+          <div class="glass-card p-6 sm:p-8 space-y-4">
+            <h3 class="font-display font-semibold text-lg text-ink">Published Live Entries</h3>
+            <div id="admin-changelog-list" class="space-y-3 text-xs text-slate">
+              <div>No custom Firebase changelog entries yet. Built-in v2.1, v2.0, and Free v1.0 entries are shown automatically.</div>
+            </div>
+          </div>
         </div>
 
         <!-- TAB 5: ADMIN INFO -->
@@ -1773,6 +1951,7 @@
           <a href="#legal-refunds" data-route="legal-refunds" class="hover:text-ink transition-colors">Refund Policy</a>
           <a href="#legal-privacy" data-route="legal-privacy" class="hover:text-ink transition-colors">Privacy Policy</a>
           <a href="#legal-disclaimers" data-route="legal-disclaimers" class="hover:text-ink transition-colors">Disclaimers</a>
+          <a href="#updates" data-route="updates" class="hover:text-ink transition-colors">Updates &amp; Changelog</a>
           <a href="#support" data-route="support" class="hover:text-ink transition-colors">Support</a>
         </div>
         <a href="#admin" data-route="admin" class="text-[11px] text-slate/60 hover:text-ink transition-colors">Admin</a>
@@ -1830,7 +2009,7 @@
     } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const validPages = ['home', 'free', 'vip', 'support', 'limits', 'legal', 'admin'];
+    const validPages = ['home', 'free', 'vip', 'updates', 'support', 'limits', 'legal', 'admin'];
     const validLegalTabs = ['terms', 'license', 'refunds', 'privacy', 'disclaimers'];
 
     /* ---------------------------------------------------------------------
@@ -1926,7 +2105,7 @@
     let fbReady = false;
     let publicConfig = {
       availability: 'online',
-      buildLabel: 'VIP v2.0',
+      buildLabel: 'VIP v2.1',
       freeZipUrl: 'https://files.catbox.moe/ftozds.zip',
       bannerOn: false,
       bannerText: '',
@@ -2255,7 +2434,7 @@
       if (availText) availText.textContent = labelMap[avail] || labelMap.online;
 
       document.querySelectorAll('.dynamic-build-label').forEach((el) => {
-        el.textContent = publicConfig.buildLabel || 'VIP v2.0';
+        el.textContent = publicConfig.buildLabel || 'VIP v2.1';
       });
 
       const freeUrl = publicConfig.freeZipUrl || 'https://files.catbox.moe/ftozds.zip';
@@ -2291,7 +2470,7 @@
       const setPause = document.getElementById('set-vip-paused');
       const setPauseMsg = document.getElementById('set-vip-paused-msg');
       if (setAvail) setAvail.value = avail;
-      if (setBuild) setBuild.value = publicConfig.buildLabel || 'VIP v2.0';
+      if (setBuild) setBuild.value = publicConfig.buildLabel || 'VIP v2.1';
       if (setUrl) setUrl.value = freeUrl;
       if (setBanOn) setBanOn.checked = Boolean(publicConfig.bannerOn);
       if (setBanTxt) setBanTxt.value = publicConfig.bannerText || '';
@@ -2712,7 +2891,7 @@
       `).join('');
 
       // Page Breakdown
-      const pages = ['home', 'free', 'vip', 'support', 'limits', 'legal'];
+      const pages = ['home', 'free', 'vip', 'updates', 'support', 'limits', 'legal'];
       const pageCounts = pages.map((p) => ({
         name: p,
         count: allEvents.filter((e) => e.type === 'page_view' && e.page === p).length
@@ -3013,7 +3192,7 @@
       try {
         await setDoc(pubDoc('siteConfig', 'public'), {
           availability: document.getElementById('set-availability').value,
-          buildLabel: document.getElementById('set-build-label').value.trim() || 'VIP v2.0',
+          buildLabel: document.getElementById('set-build-label').value.trim() || 'VIP v2.1',
           freeZipUrl: document.getElementById('set-free-url').value.trim() || 'https://files.catbox.moe/ftozds.zip',
           bannerOn: document.getElementById('set-banner-on').checked,
           bannerText: document.getElementById('set-banner-text').value.trim(),
@@ -3040,6 +3219,184 @@
     });
 
     /* ---------------------------------------------------------------------
+       6B. LIVE CHANGELOG (#updates + #admin Publisher)
+    --------------------------------------------------------------------- */
+    const DEFAULT_CHANGELOG = [
+      {
+        id: 'builtin-v2-1',
+        builtin: true,
+        version: 'VIP v2.1',
+        tier: 'VIP',
+        date: 'Dec 14, 2026',
+        title: 'Anime Themes, Customization Hub, Two-Way Files & Mic Passthrough',
+        notes: [
+          'Added Kawaii Anime, Mature Anime (SFW), Snowy Mono, OLED Black, and Emerald themes plus 0% Codespace CPU Client Ambient FX.',
+          'Upgraded the floating pill to be draggable with an unminimize Focus button and a tabbed Hub drawer.',
+          'Added two-way drag-and-drop file upload straight into remote Chrome ~/Downloads alongside the Downloads saver.',
+          'Added Microphone passthrough (Private_Chromium_Mic) and a 160 kbps Stereo / 64 kbps Mono Opus audio toggle.',
+          'Added Desktop Wallpaper uploader, built-in Live Wallpaper Start Page (/_newtab), Mini App Drawer (Files, Notepad, Terminal), Fallback Clipboard Bridge, Quality Presets, and live CPU/RAM Stats HUD.'
+        ],
+        createdAt: 1765740000000
+      },
+      {
+        id: 'builtin-v2-0',
+        builtin: true,
+        version: 'VIP v2.0',
+        tier: 'VIP',
+        date: 'Dec 12, 2026',
+        title: 'KasmVNC Dynamic WebP Engine & Zero-Setup Auto-Boot',
+        notes: [
+          'Replaced standard noVNC with KasmVNC dynamic WebP streaming for smoother scrolling and video.',
+          'Added zero-dependency Node gateway with 160 kbps stereo Opus audio and single-stream echo lock.',
+          'Added full Noto Color Emoji + Japanese/Korean/Chinese fonts and plug-and-play devcontainer auto-boot.'
+        ],
+        createdAt: 1765560000000
+      },
+      {
+        id: 'builtin-free-1-0',
+        builtin: true,
+        version: 'Free v1.0 Clean',
+        tier: 'Free',
+        date: 'Dec 14, 2026',
+        title: 'Trimmed Self-Serve Free ZIP Under GitHub Upload Limit',
+        notes: [
+          'Trimmed unused Replit sandbox and dead UI files from 209 files down to 77 files so GitHub browser upload works smoothly.',
+          'Updated devcontainer install command with --no-frozen-lockfile for clean first-time builds.'
+        ],
+        createdAt: 1765720000000
+      }
+    ];
+
+    let liveChangelog = [];
+    let clFilter = 'All';
+
+    function renderChangelog() {
+      const feed = document.getElementById('changelog-feed');
+      const adminList = document.getElementById('admin-changelog-list');
+      const combined = [...liveChangelog, ...DEFAULT_CHANGELOG].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+      const filtered = combined.filter((item) => clFilter === 'All' || item.tier === clFilter);
+
+      if (feed) {
+        if (!filtered.length) {
+          feed.innerHTML = '<div class="glass-card p-8 text-center text-sm text-slate">No changelog entries for this filter yet.</div>';
+        } else {
+          feed.innerHTML = '';
+          filtered.forEach((item) => {
+            const card = document.createElement('article');
+            card.className = 'glass-card p-6 sm:p-8 space-y-4';
+
+            const top = document.createElement('div');
+            top.className = 'flex flex-wrap items-center justify-between gap-2';
+            const badges = document.createElement('div');
+            badges.className = 'flex flex-wrap items-center gap-2';
+
+            const verBadge = document.createElement('span');
+            verBadge.className = 'font-mono text-xs font-semibold px-3 py-1 rounded-full bg-ink text-snow';
+            verBadge.textContent = item.version || 'Update';
+
+            const tierBadge = document.createElement('span');
+            tierBadge.className = 'text-xs font-semibold px-2.5 py-1 rounded-full border border-ink/15 bg-white text-ink';
+            tierBadge.textContent = item.tier || 'VIP';
+
+            badges.appendChild(verBadge);
+            badges.appendChild(tierBadge);
+
+            const dateEl = document.createElement('span');
+            dateEl.className = 'text-xs font-mono text-slate';
+            dateEl.textContent = item.date || '';
+
+            top.appendChild(badges);
+            top.appendChild(dateEl);
+
+            const titleEl = document.createElement('h2');
+            titleEl.className = 'font-display font-semibold text-xl sm:text-2xl text-ink';
+            titleEl.textContent = item.title || '';
+
+            const ul = document.createElement('ul');
+            ul.className = 'space-y-2 text-sm text-slate list-disc pl-5 leading-relaxed';
+            (Array.isArray(item.notes) ? item.notes : []).forEach((line) => {
+              const li = document.createElement('li');
+              li.textContent = line;
+              ul.appendChild(li);
+            });
+
+            card.appendChild(top);
+            card.appendChild(titleEl);
+            card.appendChild(ul);
+            feed.appendChild(card);
+          });
+        }
+      }
+
+      if (adminList) {
+        if (!liveChangelog.length) {
+          adminList.innerHTML = '<div class="text-xs text-slate">No custom Firebase changelog entries yet. Built-in v2.1, v2.0, and Free v1.0 entries are shown automatically.</div>';
+        } else {
+          adminList.innerHTML = '';
+          liveChangelog.forEach((item) => {
+            const row = document.createElement('div');
+            row.className = 'flex items-center justify-between gap-3 rounded-2xl border border-ink/12 bg-white/80 px-4 py-3';
+            const left = document.createElement('div');
+            left.className = 'min-w-0';
+            left.innerHTML = `<div class="font-semibold text-ink text-xs">${item.version || ''} (${item.tier || ''}) - ${item.title || ''}</div><div class="text-[11px] text-slate">${item.date || ''}</div>`;
+            const del = document.createElement('button');
+            del.type = 'button';
+            del.className = 'shrink-0 px-3 py-1 rounded-full border border-ink/15 bg-white hover:bg-ink hover:text-snow text-[11px] font-semibold text-slate transition-colors cursor-pointer';
+            del.textContent = 'Delete';
+            del.addEventListener('click', async () => {
+              const ok = await askConfirm('Delete Changelog Entry?', `Remove ${item.version} from #updates?`);
+              if (!ok) return;
+              await deleteDoc(pubDoc('changelogEntries', item.id)).catch(() => {});
+              showToast('Changelog entry removed');
+            });
+            row.appendChild(left);
+            row.appendChild(del);
+            adminList.appendChild(row);
+          });
+        }
+      }
+    }
+
+    document.querySelectorAll('.cl-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        clFilter = btn.getAttribute('data-cl-filter');
+        document.querySelectorAll('.cl-filter-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('bg-ink', active);
+          b.classList.toggle('text-snow', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-ink', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-ink/15', !active);
+        });
+        renderChangelog();
+      });
+    });
+
+    document.getElementById('add-changelog-form')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!fbReady || !db) { showToast('Firebase not connected'); return; }
+      const version = document.getElementById('cl-version-in').value.trim();
+      const tier = document.getElementById('cl-tier-in').value;
+      const date = document.getElementById('cl-date-in').value.trim() || new Date().toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' });
+      const title = document.getElementById('cl-title-in').value.trim();
+      const notes = document.getElementById('cl-notes-in').value.split('\n').map((s) => s.trim()).filter(Boolean);
+      if (!version || !title || !notes.length) return;
+      try {
+        await addDoc(pubCol('changelogEntries'), { version, tier, date, title, notes, createdAt: Date.now() });
+        document.getElementById('cl-version-in').value = '';
+        document.getElementById('cl-date-in').value = '';
+        document.getElementById('cl-title-in').value = '';
+        document.getElementById('cl-notes-in').value = '';
+        showToast('Published to #updates');
+      } catch (err) {
+        showToast('Could not publish changelog');
+      }
+    });
+
+    renderChangelog();
+
+    /* ---------------------------------------------------------------------
        7. BOOTSTRAP PUBLIC LISTENERS & ADMIN STATE
     --------------------------------------------------------------------- */
     function initFirebaseFlow() {
@@ -3050,6 +3407,13 @@
         if (snap.exists()) publicConfig = { ...publicConfig, ...snap.data() };
         applyPublicConfig();
       }, (err) => console.warn('Public config listener error:', err));
+
+      onSnapshot(pubCol('changelogEntries'), (snap) => {
+        liveChangelog = [];
+        snap.forEach((d) => liveChangelog.push({ id: d.id, ...d.data() }));
+        liveChangelog.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        renderChangelog();
+      }, (err) => console.warn('Changelog listener error:', err));
 
       if (activeVisitorTicketId) openVisitorTicket(activeVisitorTicketId);
       if (currentPage !== 'admin') logAnalyticsEvent('page_view', currentPage);
